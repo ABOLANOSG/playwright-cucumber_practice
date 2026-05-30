@@ -1,0 +1,30 @@
+{
+  "name": "practice-playwright-cucumber",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "cleanup": "rimraf ./allure-results",
+    "test": "npm run cleanup && playwright test --project chromium",
+    "test:headed": "npm run cleanup && playwright test --headed --project chromium",
+    "test:smoke": "npm run cleanup && playwright test --grep @smoke --project chromium",
+    "test:dev": "npm run cleanup && playwright test --grep @test --headed --project chromium",
+    "allure": "allure serve ./allure-results",
+    "lint": "eslint --fix"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1",
+    "allure-commandline": "^2.42.0",
+    "allure-playwright": "^3.9.0",
+    "dotenv": "^17.4.2",
+    "eslint": "^9.39.4",
+    "globals": "^17.6.0",
+    "rimraf": "^6.1.3",
+    "typescript-eslint": "^8.60.0"
+  }
+}

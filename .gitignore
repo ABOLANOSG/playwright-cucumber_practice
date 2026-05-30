@@ -1,0 +1,11 @@
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+report/
+allure-results/
+test-results/
+pw-report/
+.env
+.vscode
