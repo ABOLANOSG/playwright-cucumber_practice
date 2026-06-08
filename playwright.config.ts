@@ -17,7 +17,7 @@ export default defineConfig({
   ],
 
   use: {
-    baseURL: process.env.BASE_URL,
+    baseURL: "https://www.wallstreetprep.com/",
     testIdAttribute: "id",
     trace: "on-first-retry",
     screenshot: "only-on-failure",

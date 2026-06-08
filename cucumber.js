@@ -7,7 +7,7 @@ module.exports = {
         ],
         paths: ["features/**/*.feature"],
         format: [
-            "progress",
+            "summary",
             "html:reports/cucumber-report.html",
             "json:reports/cucumber-report.json",
             "allure-cucumberjs/reporter"

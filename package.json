@@ -8,8 +8,7 @@
     "test:headed": "npm run cleanup && playwright test --headed --project chromium",
     "test:smoke": "npm run cleanup && playwright test --grep @smoke --project chromium",
     "test:dev": "npm run cleanup && playwright test --grep @test --headed --project chromium",
-    "test:cucumber": "npm run cleanup && cucumber-js",
-    "test:cucumber:smoke": "npm run cleanup && cucumber-js --tags @smoke",
+    "test:cucumber": "npm run cleanup && cucumber-js --format progress",
     "allure": "allure serve ./allure-results",
     "lint": "eslint --fix"
   },

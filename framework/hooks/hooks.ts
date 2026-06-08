@@ -3,7 +3,7 @@ import { chromium } from "@playwright/test";
 import { CustomWorld } from "../support/world";
 import dotenv from "dotenv";
 
-dotenv.config();
+dotenv.config({quiet: true});
 
 Before(async function (this: CustomWorld) {
     this.browser = await chromium.launch({headless:true});
