@@ -1,15 +1,17 @@
 {
     "compilerOptions": {
         "target": "es2022",
-        "module": "commonjs",
-        "moduleResolution": "node",
+        "module": "node16",
+        "moduleResolution": "Node16",
         "esModuleInterop": true,
         "strict": true,
-        "types": ["node"]
+        "types": ["node"],
+        "skipLibCheck": true,
+        "noEmit": true
     },
     "include": [
         "framework/**/*.ts",
-        "features/**/*.ts",
+        "features/**/*.feature",
         "tests/**/*.ts",
         "playwright.config.ts"
     ]

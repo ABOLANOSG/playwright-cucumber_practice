@@ -10,8 +10,10 @@
     "test:dev": "npm run cleanup && playwright test --grep @test --headed --project chromium",
     "test:cucumber": "npm run cleanup && cucumber-js",
     "test:cucumber:smoke": "npm run cleanup && cucumber-js --tags @smoke",
+    "code": "node practice.js", 
     "allure": "allure serve ./allure-results",
-    "lint": "eslint --fix"
+    "lint": "eslint --fix",
+    "lint:ci": "eslint ."
   },
   "keywords": [],
   "author": "",
@@ -30,6 +32,8 @@
     "globals": "^17.6.0",
     "rimraf": "^6.1.3",
     "ts-node": "^10.9.2",
-    "typescript-eslint": "^8.60.0"
+    "typescript-eslint": "^8.60.0",
+    "@faker-js/faker": "10.4.0",
+    "otpauth": "9.5.1"
   }
 }

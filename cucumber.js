@@ -2,10 +2,11 @@ module.exports = {
     default: {
         requireModule: ["ts-node/register"],
         require: [
+            "framework/support/world.ts",
             "framework/steps/**/*.ts",
             "framework/hooks/**/*.ts"
         ],
-        paths: ["features/**/*.feature"],
+        paths: ["tests/features/**/*.feature"],
         format: [
             "progress",
             "html:reports/cucumber-report.html",
