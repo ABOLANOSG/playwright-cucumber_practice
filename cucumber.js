@@ -3,11 +3,14 @@ module.exports = {
         requireModule: ["ts-node/register"],
         require: [
             "framework/steps/**/*.ts",
-            "framework/hooks/**/*.ts"
+            "framework/hooks/**/*.ts",
+            "framework/support/**/*.ts"
         ],
-        paths: ["features/**/*.feature"],
+        paths: ["./features/**/*.feature"],
         format: [
-            "progress",
+            "message",
+            "summary",
+            "progress-bar",
             "html:reports/cucumber-report.html",
             "json:reports/cucumber-report.json",
             "allure-cucumberjs/reporter"
